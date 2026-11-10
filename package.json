@@ -5,28 +5,24 @@
   "description": "Editor-only Wavefront OBJ import into glTF 2.0 geometry.",
   "author": "MASS4",
   "license": "MIT",
-  "exclude": [
-    "Brick~/Tests",
-    ".github",
-    ".gitignore",
-    ".script-*.py",
-    ".script-*.cs",
-    ".script-*.sh"
-  ],
   "editorOnly": true,
-  "categories": [
-    "turian:importers"
-  ],
-  "keywords": [
-    "obj",
-    "mesh",
-    "importer"
-  ],
+  "categories": ["turian:importers"],
+  "keywords": ["obj", "mesh", "importer"],
   "roles": {
     "source": "Brick~/Source",
     "tests": "Brick~/Tests",
     "precast": "Brick~/Precast",
     "bake": "Brick~/Bake"
   },
+  "exclude": [
+    "Brick~/Tests",
+    ".github",
+    ".gitignore",
+    ".local",
+    ".script-*.py",
+    ".script-*.cs",
+    ".script-*.sh",
+    ".script-*.ps1"
+  ],
   "bake": "auto"
 }
