@@ -8,6 +8,12 @@
   "editorOnly": true,
   "categories": ["turian:importers"],
   "keywords": ["obj", "mesh", "importer"],
+  "presentation": {
+    "images": [
+      { "path": "cover.png", "caption": "Wavefront OBJ importer: Editor import of OBJ into glTF" },
+      { "path": "screenshot-1.png", "caption": "Imported OBJ models in the Studio scene view, inspector and asset browser" }
+    ]
+  },
   "roles": {
     "source": "Brick~/Source",
     "tests": "Brick~/Tests",

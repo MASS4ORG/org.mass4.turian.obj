@@ -2,6 +2,10 @@
 
 Editor-only import of `.obj` sources into `primary.glb` through the editor's shared Assimp converter. It provides no runtime assemblies or separate OBJ parser dependency; exported games read glTF 2.0 geometry.
 
+## Screenshots
+
+![Imported OBJ models in the Studio scene view, inspector and asset browser](Brick~/Presentation/screenshot-1.png)
+
 Licensed under MIT. See `package.json` for version and engine compatibility.
 
 ## Install
